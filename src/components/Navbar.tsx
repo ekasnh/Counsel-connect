@@ -11,6 +11,7 @@ const Navbar = () => {
     { to: "/resources", label: "Resources" },
     { to: "/about", label: "About" },
     { to: "/contact", label: "Contact" },
+    { to: "/suggestions", label: "Suggestions" },
     { to: "/settings", label: "Settings" },
   ];
 
