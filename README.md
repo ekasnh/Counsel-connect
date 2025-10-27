@@ -14,6 +14,7 @@ A responsive and intelligent web application that allows users to search, explor
 - **User Authentication** — Secure login with Google OAuth (if integrated).  
 
 ---
+## link to app -: (https://sl1nk.com/bdfvz)
 
 ## 🧠 Tech Stack
 
