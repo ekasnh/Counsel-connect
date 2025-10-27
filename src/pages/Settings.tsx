@@ -131,20 +131,18 @@ const Settings = () => {
 
             <Card className="shadow-card">
               <CardHeader>
-                <CardTitle>About Your Account</CardTitle>
+                <CardTitle>Privacy & Data</CardTitle>
                 <CardDescription>
-                  Information about your Counsel Connect account
+                  Information about your data and privacy
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <div className="space-y-2 text-sm text-muted-foreground">
                   <p>
-                    Your account is secured with Google authentication, ensuring 
-                    your data remains private and protected.
+                    Your preferences are stored locally in your browser for a personalized experience.
                   </p>
                   <p>
-                    All your legal queries and preferences are stored securely 
-                    and are never shared with third parties.
+                    All legal queries are processed securely and are never shared with third parties.
                   </p>
                 </div>
               </CardContent>
