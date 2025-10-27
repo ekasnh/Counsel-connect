@@ -1,73 +1,60 @@
-# Welcome to your Lovable project
+# ⚖️ Law Search Web App
 
-## Project info
+A responsive and intelligent web application that allows users to search, explore, and analyze legal cases, judgments, and acts efficiently. Designed for lawyers, students, and researchers, this app provides a seamless interface for quick legal information retrieval.
 
-**URL**: https://lovable.dev/projects/0a2efa32-b1f5-4540-8379-f3ed16e20761
+---
 
-## How can I edit this code?
+## 🚀 Features
 
-There are several ways of editing your application.
+- **Advanced Legal Search** — Search across multiple databases using keywords, case numbers, or acts.  
+- **Smart Filters** — Filter results by court, date, jurisdiction, or category.  
+- **Case Summaries** — Get AI-generated concise summaries of lengthy judgments.  
+- **Bookmark & History** — Save and revisit important cases.  
+- **Responsive UI** — Works perfectly on desktop, tablet, and mobile.  
+- **User Authentication** — Secure login with Google OAuth (if integrated).  
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/0a2efa32-b1f5-4540-8379-f3ed16e20761) and start prompting.
+## 🧠 Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+**Frontend:**  
+- HTML5, CSS3, JavaScript (ES6+)  
+- Bootstrap / TailwindCSS for styling  
+- Axios (for API requests)
 
-**Use your preferred IDE**
+**Backend:**  
+- Flask (Python) / Node.js (Express)  
+- RESTful APIs for handling search and data retrieval  
+- SQLite / MongoDB (for storing user data, bookmarks, and logs)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+**Optional Integrations:**  
+- Google SSO for login  
+- ElasticSearch / OpenAI API for semantic legal search  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## ⚙️ Installation & Setup
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Prerequisites
+Ensure you have the following installed:
+- [Python 3.10+](https://www.python.org/downloads/) or [Node.js 18+](https://nodejs.org/)
+- [Git](https://git-scm.com/)
+- Package manager: `pip` (Python) or `npm` (Node.js)
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+### Clone the Repository
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+```bash
+git clone https://github.com/your-username/law-search-webapp.git
+cd law-search-webapp
 
-**Edit a file directly in GitHub**
+cd backend
+pip install -r requirements.txt
+python app.py
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/0a2efa32-b1f5-4540-8379-f3ed16e20761) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+cd frontend
+# If using plain HTML/CSS/JS, simply open index.html in browser
+# If using Node.js (for Express/React setup)
+npm install
+npm start
